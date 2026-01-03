@@ -62,3 +62,7 @@ Code Minification: In web development, "minifiers" use lexical analysis to strip
 Static Analysis and Linters: Tools that check your code for bugs before you run it (like ESLint or SonarQube) first tokenize the code to understand its structure. They can then warn you if you have unused variables or syntax errors.
 
 Next Steps (Future Scope): While this program serves as a strong educational model, a production-level lexer would need to handle more complex scenarios, such as detecting string literals (text inside quotes " "), handling comments (// or /* ... */), and tracking line numbers to provide useful error messages during compilation.
+
+#OUTPUT
+
+![Image](https://github.com/user-attachments/assets/db2a16d4-c4ba-49b0-aed8-3a00384f5241)
